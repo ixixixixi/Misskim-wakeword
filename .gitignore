@@ -1,0 +1,16 @@
+# 서명 키 — 절대 올리지 말 것
+*.keystore
+
+# 빌드 산출물
+*.apk
+*.idsig
+build-manual/
+build/
+.gradle/
+
+# 의존성 바이너리 (빌드 시 별도 준비)
+downloads/
+libs-aar/
+
+# 검수 로그
+*.err
